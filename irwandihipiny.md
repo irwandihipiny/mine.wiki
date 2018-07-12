@@ -9,14 +9,14 @@
 
 <details open> 
 <summary>MO-SECURE</summary>
-<code>[Vision-based Vehicle Entrance Control System for Samajaya]</code><br>
+<code>[vision-based vehicle entrance control system for samajaya]</code><br>
 <a href="https://www.youtube.com/watch?v=6MnjqZXU-bA">clip1</a><br>
 <a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 </details>
 <br>
 <details open> 
-<summary>MO-LEARN: Learning Through Motion</summary>
-<code>[A simple Augmented-Reality computer game relying on motion and face detection as inputs. Suitable for large 
+<summary>mo-learn: learning through motion</summary>
+<code>[a simple augmented-reality computer game relying on motion and face detection as inputs. suitable for large 
 screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
@@ -26,21 +26,22 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 </details>
 <br>
 <details open> 
-<summary>MO-WALL</summary>
-<code>[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
+<summary>mo-wall</summary>
+<code>[A motion-based info-kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/hWwYp8/2_copy.jpg" alt="2 copy" border="0" /></a>
 </details>
 <br>
 <details open> 
-<summary>Biometric Identification of Sea Turtles (Chelonia mydas)</summary>
+<summary>biometric identification of sea turtles (chelonia mydas)</summary>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2019). Towards Automated Biometric
 Identification of Sea Turtles (Chelonia mydas). To appear in International Journal
-of Pure and Applied Mathematics, Kuwait.</code><br>
+of Pure and Applied Mathematics, Kuwait.</code><br><br>
 <code>dataset will be uploaded soon</code>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 
 ***
 ### my datasets
+TBA
 ***
