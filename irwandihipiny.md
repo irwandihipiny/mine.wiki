@@ -32,6 +32,14 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/hWwYp8/2_copy.jpg" alt="2 copy" border="0" /></a>
 </details>
 
+<details open> 
+<summary>Biometric Identification of Sea Turtles (Chelonia mydas)</summary>
+<code>...</code>
+<br>
+<a href="https://ibb.co/cOnHGo"><img src="https://image.ibb.co/byvhhT/1.png" alt="1" border="0"></a>
+<a href="https://ibb.co/fjgzU8"><img src="https://image.ibb.co/jitrbo/2.png" alt="2" border="0"></a>
+</details>
+
 ***
 ### my datasets
 ***
