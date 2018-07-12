@@ -34,7 +34,10 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
 <details open> 
 <summary>Biometric Identification of Sea Turtles (Chelonia mydas)</summary>
-<code>...</code><br>
+<code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2019). Towards Automated Biometric
+Identification of Sea Turtles (Chelonia mydas). To appear in International Journal
+of Pure and Applied Mathematics, Kuwait.</code><br>
+<code>dataset will be uploaded soon</code>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 
