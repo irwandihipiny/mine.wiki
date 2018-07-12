@@ -7,13 +7,13 @@
 
 ***
 
-<details> 
+<details open> 
 <summary>MO-SECURE</summary>
 <code>[Vision-based Vehicle Entrance Control System for Samajaya]</code>
 <a href="https://www.youtube.com/watch?v=6MnjqZXU-bA">clip1</a>
 </details>
 
-<details> 
+<details open> 
 <summary>MO-LEARN: Learning Through Motion</summary>
 <code>[A simple Augmented-Reality computer game relying on motion and face detection as inputs. Suitable for large 
 screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
@@ -24,7 +24,7 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <a href="https://ibb.co/fdTFmo"><img src="https://thumb.ibb.co/fdTFmo/alphabets.jpg" alt="alphabets" border="0"></a> <a href="https://ibb.co/nxWqK8"><img src="https://thumb.ibb.co/nxWqK8/colors.jpg" alt="colors" border="0"></a> <a href="https://ibb.co/fQXKCT"><img src="https://thumb.ibb.co/fQXKCT/numbers.jpg" alt="numbers" border="0"></a>
 </details>
 
-<details> 
+<details open> 
 <summary>MO-WALL</summary>
 <code>[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 </details>
