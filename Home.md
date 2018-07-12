@@ -10,8 +10,13 @@
 [clip0] https://www.youtube.com/watch?v=6MnjqZXU-bA
 
 **MO-LEARN: Learning Through Motion**
-[A simple Augmented-Reality computer game relying on motion and face detection as inputs]
+[A simple Augmented-Reality computer game relying on motion and face detection as inputs. Suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]
 [learn-color] https://youtu.be/LGgK75R9QXQ
+[learn-numbers] Link TBA
+[learn-alphabets] Link TBA
+
+**MO-WALL**
+[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]
 
 
 
