@@ -1,9 +1,13 @@
 # hi welcome to my page,
 
-my google scholar's page: https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en
+my google scholar's page: https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en<br>
 my unimas's page: https://expert.unimas.my/profile/1396
 
-### things i'd completed/currently working on:
+### news
+* won a gold medal for MO-LEARN in SIIDEX2018's Open Category, https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
+***
+
+### stuffs i'd completed/currently working on:
 
 ***
 
