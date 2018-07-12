@@ -53,12 +53,12 @@ of Pure and Applied Mathematics, Kuwait.</code><br><br>
 
 ### Current PhDs/MSces/MAITs
 * silvia joseph, PhD, "iban's plaited mat motifs recognition using invariant image features"
-* marcella peter, MSc, "facial expression synthesis using kernel approach",  co-supervising with dr jacey-lynn minoi
+* marcella peter, MSc, "facial expression synthesis using kernel approach",  <code>co-supervising with dr jacey-lynn minoi</code>
 
 ***
 
 ### Previous PhDs/MSces/MAITs
-* silvia joseph, MAIT, "unsupervised classification of intrusive igneous rock thin section images using edge detection and colour analysis", [<a href="https://ieeexplore.ieee.org/document/8120669/">Paper 1</a>] - now at dept. of minerals and geoscience, malaysia.
+* silvia joseph, MAIT, "unsupervised classification of intrusive igneous rock thin section images using edge detection and colour analysis", [<a href="https://ieeexplore.ieee.org/document/8120669/">Paper 1</a>] <code>- now at dept. of minerals and geoscience, malaysia.</code>
 
 ***
 
