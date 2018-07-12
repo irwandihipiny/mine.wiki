@@ -28,7 +28,7 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <summary>MO-WALL</summary>
 <code>[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
-<a href="https://ibb.co/bDrNhT"><img src="https://thumb.ibb.co/bDrNhT/2_copy.jpg" alt="2_copy" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/hWwYp8/2_copy.jpg" alt="2 copy" border="0" /></a>
 </details>
 
 ***
