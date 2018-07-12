@@ -11,6 +11,6 @@ https://www.youtube.com/watch?v=6MnjqZXU-bA
 
 **MO-LEARN: Learning Through Motion**
 [A simple Augmented-Reality computer game relying on motion and face detection as inputs]
-![](./11.tiff)
+![test](https://github.com/irwandihipiny/mine/blob/master/11.tiff)
 
 
