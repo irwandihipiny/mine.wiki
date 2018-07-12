@@ -13,8 +13,6 @@
 <a href="https://www.youtube.com/watch?v=6MnjqZXU-bA">clip1</a>
 </details>
 
-[clip0] 
-
 <details> 
 <summary>MO-LEARN: Learning Through Motion</summary>
 <code>[A simple Augmented-Reality computer game relying on motion and face detection as inputs. Suitable for large 
@@ -31,5 +29,6 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <code>[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 </details>
 
-
-
+***
+### my datasets
+***
