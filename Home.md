@@ -7,10 +7,11 @@
 
 **MO-SECURE**
 [Vision-based Vehicle Entrance Control System for Samajaya]
-https://www.youtube.com/watch?v=6MnjqZXU-bA
+[clip0] https://www.youtube.com/watch?v=6MnjqZXU-bA
 
 **MO-LEARN: Learning Through Motion**
 [A simple Augmented-Reality computer game relying on motion and face detection as inputs]
-![test](https://github.com/irwandihipiny/mine/blob/master/11.tiff)
+[learn-color] https://youtu.be/LGgK75R9QXQ
+
 
 
