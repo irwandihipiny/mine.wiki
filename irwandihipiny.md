@@ -34,9 +34,8 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
 <details open> 
 <summary>Biometric Identification of Sea Turtles (Chelonia mydas)</summary>
-<code>...</code>
-<br>
-<a href="https://ibb.co/iuDPwo"><img src="https://thumb.ibb.co/iuDPwo/1.png" alt="1" border="0" /></a>
+<code>...</code><br>
+<a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 
 ***
