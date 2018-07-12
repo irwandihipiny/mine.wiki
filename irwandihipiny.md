@@ -8,9 +8,6 @@ my unimas's page: https://expert.unimas.my/profile/1396
 ***
 
 ### stuffs i'd completed/currently working on:
-
-***
-
 <details open> 
 <summary>MO-SECURE</summary>
 <code>[vision-based vehicle entrance control system for samajaya]</code><br>
