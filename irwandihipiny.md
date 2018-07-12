@@ -5,6 +5,7 @@ my unimas's page: https://expert.unimas.my/profile/1396
 
 ### news
 * won a gold medal for MO-LEARN in SIIDEX2018's Open Category, https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
+
 ***
 
 ### stuffs i'd completed/currently working on:
@@ -49,6 +50,18 @@ of Pure and Applied Mathematics, Kuwait.</code><br><br>
 </details>
 
 ***
+
+### Current PhDs/MSces/MAITs
+* silvia joseph, PhD, "iban's plaited mat motifs recognition using invariant image features"
+* marcella peter, MSc, "facial expression synthesis using kernel approach",  co-supervising with dr jacey-lynn minoi
+
+***
+
+### Previous PhDs/MSces/MAITs
+* silvia joseph, MAIT, "unsupervised classification of intrusive igneous rock thin section images using edge detection and colour analysis", [<a href="https://ieeexplore.ieee.org/document/8120669/">Paper 1</a>] - now at dept. of minerals and geoscience, malaysia.
+
+***
+
 ### my datasets
 TBA
 ***
