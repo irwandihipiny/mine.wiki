@@ -1,7 +1,7 @@
 # hi welcome to my page,
 
-### my google scholar's page: https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en
-### my unimas's page: https://expert.unimas.my/profile/1396
+my google scholar's page: https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en
+my unimas's page: https://expert.unimas.my/profile/1396
 
 ### things i'd completed/currently working on:
 
@@ -37,7 +37,7 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2019). Towards Automated Biometric
 Identification of Sea Turtles (Chelonia mydas). To appear in International Journal
 of Pure and Applied Mathematics, Kuwait.</code><br><br>
-<code>dataset will be uploaded soon</code>
+<code>dataset will be uploaded soon</code><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 <br>
