@@ -7,25 +7,29 @@
 
 ***
 
-**MO-SECURE**
-[Vision-based Vehicle Entrance Control System for Samajaya]
-[clip0] https://www.youtube.com/watch?v=6MnjqZXU-bA
+<details> 
+<summary>MO-SECURE</summary>
+<code>[Vision-based Vehicle Entrance Control System for Samajaya]</code>
+<a href="https://www.youtube.com/watch?v=6MnjqZXU-bA">clip1</a>
+</details>
 
-***
+[clip0] 
 
 <details> 
-  <summary>MO-LEARN: Learning Through Motion</summary>
-[A simple Augmented-Reality computer game relying on motion and face detection as inputs. Suitable for large 
-screen display (minus keyboard, mouse, touchscreen et cetera)]
+<summary>MO-LEARN: Learning Through Motion</summary>
+<code>[A simple Augmented-Reality computer game relying on motion and face detection as inputs. Suitable for large 
+screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
-<a href="https://youtu.be/LGgK75R9QXQ">[learn-color]</a>
-<a href="https://youtu.be/rq7CyD3f7OE">[learn-numbers]</a>
+<a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
+<a href="https://youtu.be/rq7CyD3f7OE">clip2</a>
 <br>
 <a href="https://ibb.co/fdTFmo"><img src="https://thumb.ibb.co/fdTFmo/alphabets.jpg" alt="alphabets" border="0"></a> <a href="https://ibb.co/nxWqK8"><img src="https://thumb.ibb.co/nxWqK8/colors.jpg" alt="colors" border="0"></a> <a href="https://ibb.co/fQXKCT"><img src="https://thumb.ibb.co/fQXKCT/numbers.jpg" alt="numbers" border="0"></a>
 </details>
 
-**MO-WALL**
-[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]
+<details> 
+<summary>MO-WALL</summary>
+<code>[A motion-based Info-Kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
+</details>
 
 
 
