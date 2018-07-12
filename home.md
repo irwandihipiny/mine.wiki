@@ -3,6 +3,8 @@
 my google scholar's page: https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en<br>
 my unimas's page: https://expert.unimas.my/profile/1396
 
+_my research interests are computer vision and animal biometrics_
+
 ### news
 * won a gold medal for MO-LEARN in SIIDEX2018's Open Category, https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
 
