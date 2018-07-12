@@ -9,7 +9,7 @@
 
 <details open> 
 <summary>MO-SECURE</summary>
-<code>[Vision-based Vehicle Entrance Control System for Samajaya]</code>
+<code>[Vision-based Vehicle Entrance Control System for Samajaya]</code><br>
 <a href="https://www.youtube.com/watch?v=6MnjqZXU-bA">clip1</a><br>
 <a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 </details>
