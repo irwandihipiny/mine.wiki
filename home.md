@@ -12,7 +12,7 @@ _my research interests are computer vision and animal biometrics. i also [[doodl
 
 ### stuffs i'd completed/currently working on:
 <details open> 
-<summary>MO-SECURE</summary>
+<summary>mo-secure</summary>
 <code>[vision-based vehicle entrance control system for samajaya]</code><br>
 <a href="https://www.youtube.com/watch?v=6MnjqZXU-bA">clip1</a><br>
 <a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
