@@ -44,11 +44,7 @@ of Pure and Applied Mathematics, Kuwait.</code><br><br>
 <details open> 
 <summary>activity recognition using gaze</summary>
 <code>i worked on learning to recognise activities using image regions extracted around gaze fixations. my PhD (2014) thesis is available <a href="http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.682564">here</a>, </code><br>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/j8yUU8/130_186a.jpg" alt="130_186a" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/eTtw98/131_187a.jpg" alt="131_187a" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/jQx1bo/132_188a.jpg" alt="132_188a" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/hFKEwo/133_194a.jpg" alt="133_194a" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/mFHOp8/134_195a.jpg" alt="134_195a" border="0"></a>
+<a href="https://ibb.co/nhJk2T"><img src="https://thumb.ibb.co/nhJk2T/130_186a.jpg" alt="130_186a" border="0"></a> <a href="https://ibb.co/ex152T"><img src="https://thumb.ibb.co/ex152T/131_187a.jpg" alt="131_187a" border="0"></a> <a href="https://ibb.co/hivnGo"><img src="https://thumb.ibb.co/hivnGo/132_188a.jpg" alt="132_188a" border="0"></a> <a href="https://ibb.co/dkFXhT"><img src="https://thumb.ibb.co/dkFXhT/133_194a.jpg" alt="133_194a" border="0"></a> <a href="https://ibb.co/jgy7Go"><img src="https://thumb.ibb.co/jgy7Go/134_195a.jpg" alt="134_195a" border="0"></a>
 </details>
 
 ***
