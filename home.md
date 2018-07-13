@@ -68,3 +68,9 @@ of Pure and Applied Mathematics, Kuwait.</code><br><br>
 TBA
 
 ***
+
+### misc / class materials
+Love calculator <code>java class assignment</code>
+Memory tiles <code>javascript class assignment</code>
+
+***
