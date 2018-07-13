@@ -24,8 +24,8 @@ _my research interests are computer vision and animal biometrics. i also [[doodl
 screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
-<a href="https://youtu.be/rq7CyD3f7OE">clip2 </a>
-<a href="https://youtu.be/iLxj8-fQFF0>clip3 </a>
+<a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
+<a href="https://youtu.be/iLxj8-fQFF0>clip3 </a><br>
 <br>
 <a href="https://ibb.co/fdTFmo"><img src="https://thumb.ibb.co/fdTFmo/alphabets.jpg" alt="alphabets" border="0"></a> <a href="https://ibb.co/nxWqK8"><img src="https://thumb.ibb.co/nxWqK8/colors.jpg" alt="colors" border="0"></a> <a href="https://ibb.co/fQXKCT"><img src="https://thumb.ibb.co/fQXKCT/numbers.jpg" alt="numbers" border="0"></a>
 </details>
