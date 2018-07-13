@@ -73,4 +73,5 @@ TBA
 1. love calculator, [download](https://www.dropbox.com/s/k2bk52sur4s9np5/js_memory.zip?dl=0), <code>java class assignment</code>
 2. memory tiles [download](https://www.dropbox.com/s/w3tuo6zvv0jw2lu/LoveScore.java?dl=0), <code>javascript class assignment</code>
 3. [freeglut](http://freeglut.sourceforge.net/)
+4. [colah's excellent lstm tutorial](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 ***
