@@ -7,7 +7,7 @@ _my research interests are computer vision and animal biometrics. i also [[doodl
 
 ### news
 * won a gold medal for MO-LEARN in SIIDEX2018's Open Category, https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
-
+* won a gold medal for MO-WALL in INTEX2018’s Engineering & Technology Category
 ***
 
 ### stuffs i'd completed/currently working on:
