@@ -20,8 +20,8 @@ _my research interests are computer vision and animal biometrics. i also [[doodl
 <br>
 <details open> 
 <summary>mo-learn: learning through motion</summary>
-<code>[a simple augmented-reality computer game relying on motion and face detection as inputs. suitable for large 
-screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
+<code>[a simple augmented-reality (AR) computer game relying on motion and face detection as inputs. suitable for large 
+screen display since traditional input devices such as keyboard, mouse and touchscreen are impractical. please contact me for the pricing tiers]</code>
 <br>
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
@@ -32,7 +32,7 @@ screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
 <br>
 <details open> 
 <summary>mo-wall</summary>
-<code>[A motion-based info-kiosk system suitable for large screen display (minus keyboard, mouse, touchscreen et cetera)]</code>
+<code>[A motion-based info-kiosk system suitable for large screen display since traditional input devices such as keyboard, mouse and touchscreen are impractical. fully-customisable. please email me for the pricing tiers.</code>
 <br>
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/hWwYp8/2_copy.jpg" alt="2 copy" border="0" /></a>
 </details>
