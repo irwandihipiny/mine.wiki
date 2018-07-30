@@ -41,7 +41,7 @@ screen display since traditional input devices such as keyboard, mouse and touch
 <summary>biometric identification of sea turtles (chelonia mydas)</summary>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2019). Towards Automated Biometric
 Identification of Sea Turtles (Chelonia mydas). To appear in Journal of ICT Research and Application, ISSN: 2337-5787, E-ISSN: 2338-5499</code><br><br>
-<code>dataset is available <a href="https://www.dropbox.com/s/mwlynq6egez4a40/PANDANDB.zip">here</a></code><br>
+<code>dataset is available <a href="https://www.dropbox.com/s/276av9p265w6b9u/PANDANDB.zip">here</a></code><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 <br>
@@ -65,7 +65,7 @@ Identification of Sea Turtles (Chelonia mydas). To appear in Journal of ICT Rese
 ***
 
 ### my datasets
-PANDANDB, a dataset containing 140 aerial (70 raw + 70 rotated upright) images of sea turtles (Chelonia mydas), <a href="https://www.dropbox.com/s/mwlynq6egez4a40/PANDANDB.zip">download</a><br>.
+PANDANDB, a dataset containing 140 aerial (70 raw + 70 rotated upright) images of sea turtles (Chelonia mydas), <a href="https://www.dropbox.com/s/276av9p265w6b9u/PANDANDB.zip">download</a><br>.
 
 ***
 
