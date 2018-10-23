@@ -34,7 +34,7 @@ screen display since traditional input devices such as keyboard, mouse and touch
 <summary>mo-wall</summary>
 <code>[A motion-based info-kiosk system suitable for large screen display since traditional input devices such as keyboard, mouse and touchscreen are impractical. fully-customisable. please email me for the pricing tiers.</code>
 <br>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/hWwYp8/2_copy.jpg" alt="2 copy" border="0" /></a>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/mXDMWV/mowall.png" alt="2 copy" border="0" /></a>
 </details>
 <br>
 <details open> 
