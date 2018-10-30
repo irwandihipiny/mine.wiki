@@ -58,7 +58,7 @@ Identification of Sea Turtles (Chelonia mydas).</code><br><br>
 
 ### current PhDs/MSces/MAITs
 * silvia joseph, PhD, "iban's plaited mat motifs recognition using invariant image features"
-* marcella peter, MSc, "facial expression synthesis using kernel approach",  <code>co-supervising with dr jacey-lynn minoi</code>
+* marcella peter, MSc, "facial expression synthesis using kernel approach",  <code>co-sup w/ dr jacey-lynn minoi</code>
 
 ***
 
