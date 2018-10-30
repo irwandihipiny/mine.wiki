@@ -7,8 +7,8 @@ my latest <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf?dl=0
 _my research interests are computer vision, pattern recognition and educational games. i also [[doodles]]_.
 
 ### latest news
-* won a gold medal for MO-LEARN in SIIDEX2018's Open Category, https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
-* won a gold medal for MO-WALL in INTEX2018’s Engineering & Technology Category, http://www.rimc.unimas.my/images/RIMC/Intex/InTEX18_Results.pdf
+* won a gold medal for MO-LEARN at SIIDEX2018 (Open Category), https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
+* won a gold medal for MO-WALL at INTEX2018 (Engineering & Technology Category), http://www.rimc.unimas.my/images/RIMC/Intex/InTEX18_Results.pdf
 ***
 
 ### stuffs i'd completed/currently working on:
