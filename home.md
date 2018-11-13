@@ -35,6 +35,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <summary>mo-wall</summary>
 <code>[a touch-free info-kiosk software.]</code>
 <br>
+<a href="https://youtu.be/ca1pRECyv9M">clip1, </a>
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/mXDMWV/mowall.png" alt="2 copy" border="0" /></a>
 
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>
