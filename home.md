@@ -28,7 +28,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
 <a href="https://youtu.be/iLxj8-fQFF0">clip3 </a><br>
 
-<img src="https://image.ibb.co/jNTnqV/mowall.jpg" alt="mowall" border="0">
+<a href="https://ibb.co/f8q0AV"><img src="https://thumb.ibb.co/f8q0AV/mowall.jpg" alt="mowall" border="0"></a>
 
 </details>
 <br>
@@ -40,7 +40,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <a href="https://youtu.be/ca1pRECyv9M">clip1</a>
 <br>
 
-<img src="https://image.ibb.co/gmuAuq/46047351-187573778836381-3866633098082910208-n.jpg" alt="46047351-187573778836381-3866633098082910208-n" border="0">
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/jNTnqV/mowall.jpg" alt="mowall" border="0"></a>
 
 </details>
 <br>
