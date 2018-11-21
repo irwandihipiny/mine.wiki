@@ -19,6 +19,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 </details>
 <br>
+
 <details open> 
 <summary>mo-learn: learning through motion</summary>
 <code>[a set of three educational games with a touch-free interface.]</code>
@@ -28,22 +29,21 @@ _my research interests are computer vision, pattern recognition and educational 
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
 <a href="https://youtu.be/iLxj8-fQFF0">clip3 </a><br>
 
-<a href="https://ibb.co/f8q0AV"><img src="https://thumb.ibb.co/f8q0AV/mowall.jpg" alt="mowall" border="0"></a>
-
 </details>
 <br>
+
 <details open> 
 <summary>mo-wall</summary>
 <code>[a touch-free info-kiosk software.]</code>
 <br>
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>
-<a href="https://youtu.be/ca1pRECyv9M">clip1</a>
-<br>
+<a href="https://youtu.be/ca1pRECyv9M">clip1</a><br>
 
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/jNTnqV/mowall.jpg" alt="mowall" border="0"></a>
 
 </details>
 <br>
+
 <details open> 
 <summary>biometric identification of sea turtles (chelonia mydas)</summary>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2019). Towards Automated Biometric
@@ -52,6 +52,7 @@ Identification of Sea Turtles (Chelonia mydas).</code><br><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 <br>
+
 <details open> 
 <summary>activity recognition using gaze</summary>
 <code>i worked on modelling activities as a record of fixated visual landmarks, i.e., gaze regions, [<a href="https://research-information.bristol.ac.uk/en/publications/recognising-egocentric-activities-from-gaze-regions-with-multiplevoting-bag-of-words(bd136aaa-7784-422e-ad39-bc59b0765da1).html">BRISTECHREPO12</a>]. also, the gaze regions can be used to discover natural temporal cuts inside egocentric videos, [<a href="https://ieeexplore.ieee.org/document/7349836/">IEEECITA15</a>], and for measuring task performance, [<a href="https://ieeexplore.ieee.org/document/8120635/">IEEEICSIPA17a</a>]. my PhD (2014) thesis is available <a href="http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.682564">here</a>, </code><br>
