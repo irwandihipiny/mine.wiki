@@ -28,7 +28,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
 <a href="https://youtu.be/iLxj8-fQFF0">clip3 </a><br>
-<img src="https://image.ibb.co/bR6Mjq/molearn.png" alt="molearn" border="0">
+![molearn](https://image.ibb.co/bR6Mjq/molearn.png)
 </details>
 <br>
 
