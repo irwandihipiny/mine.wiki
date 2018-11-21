@@ -22,14 +22,12 @@ _my research interests are computer vision, pattern recognition and educational 
 
 <details open> 
 <summary>mo-learn: learning through motion</summary>
-<code>[a set of three educational games with a touch-free interface.]</code>
-<br>
+<code>[a set of three educational games with a touch-free interface.]</code><br>
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/139532623640497">more details, </a>
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
 <a href="https://youtu.be/iLxj8-fQFF0">clip3 </a><br>
-<a href="https://ibb.co/diGyVV"><img src="https://image.ibb.co/bR6Mjq/molearn.png" alt="molearn" border="0"></a>
-</details>
+<a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 <br>
 
 <details open> 
@@ -37,8 +35,8 @@ _my research interests are computer vision, pattern recognition and educational 
 <code>[a touch-free info-kiosk software.]</code>
 <br>
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>
-<a href="https://youtu.be/ca1pRECyv9M">clip1</a><br>
-<a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
+<a href="https://youtu.be/ca1pRECyv9M">clip1</a>
+
 </details>
 <br>
 
