@@ -23,11 +23,11 @@ _my research interests are computer vision, pattern recognition and educational 
 <summary>mo-learn: learning through motion</summary>
 <code>[a set of three educational games with a touch-free interface.]</code>
 <br>
-<a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/139532623640497">more details, </a>
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
 <a href="https://youtu.be/iLxj8-fQFF0">clip3 </a><br>
+<a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 <br>
 </details>
 <br>
