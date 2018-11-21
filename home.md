@@ -28,7 +28,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
 <a href="https://youtu.be/iLxj8-fQFF0">clip3 </a><br>
-
+<a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 </details>
 <br>
 
@@ -38,9 +38,7 @@ _my research interests are computer vision, pattern recognition and educational 
 <br>
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>
 <a href="https://youtu.be/ca1pRECyv9M">clip1</a><br>
-
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/jNTnqV/mowall.jpg" alt="mowall" border="0"></a>
-
+<a href="https://ibb.co/kK3A2T"><img src="https://image.ibb.co/gpzTp8/vlcsnap_00001.png" alt="vlcsnap_00001" border="0"></a>
 </details>
 <br>
 
