@@ -30,15 +30,15 @@ _my research interests are computer vision, pattern recognition and educational 
 
 <img src="https://image.ibb.co/mQoyfV/45709285-183952095865216-3115585618868961280-n.jpg" alt="45709285-183952095865216-3115585618868961280-n" border="0">
 
-<br>
 </details>
 <br>
 <details open> 
 <summary>mo-wall</summary>
 <code>[a touch-free info-kiosk software.]</code>
 <br>
+<a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>
 <a href="https://youtu.be/ca1pRECyv9M">clip1</a>
-<a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a><br>
+<br>
 
 <img src="https://image.ibb.co/gmuAuq/46047351-187573778836381-3866633098082910208-n.jpg" alt="46047351-187573778836381-3866633098082910208-n" border="0">
 
