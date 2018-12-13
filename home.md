@@ -2,8 +2,8 @@
 
 * my google scholar's <a href="https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en">page</a>.<br>
 * my unimas expert's <a href="https://expert.unimas.my/profile/1396">page</a>.<br> 
-* my latest <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf?dl=0">curriculum vitae</a>.<br>
-* - <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-TS.pdf?dl=0">teaching statement</a>.<br> 
+* my latest <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf">curriculum vitae</a>.<br>
+* <a href="https://www.dropbox.com/s/aji88n86reqlya1/IRWANDI-TS.pdf">teaching statement</a>.<br> 
 
 _my research interests are computer vision, pattern recognition and educational games. i also [[doodles]]_.
 
