@@ -7,6 +7,8 @@
 _my research interests are computer vision, pattern recognition and educational games. i also [[doodles]]_.
 
 ### latest news
+* our work on biometric identification of sea turtles (chelonia mydas) will be published in JICTRA (Journal on ICT Research and Applications), Volume 12 No 3, 2018<br>
+<a href="https://www.scimagojr.com/journalsearch.php?q=21100268428&amp;tip=sid&amp;exact=no" title="SCImago Journal &amp; Country Rank"><img border="0" src="https://www.scimagojr.com/journal_img.php?id=21100268428" alt="SCImago Journal &amp; Country Rank"  /></a>
 * won a gold medal for MO-LEARN at SIIDEX2018 (Open Category), https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
 * won a gold medal for MO-WALL at INTEX2018 (Engineering & Technology Category), http://www.rimc.unimas.my/images/RIMC/Intex/InTEX18_Results.pdf
 ***
