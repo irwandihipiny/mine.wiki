@@ -1,4 +1,4 @@
-# hello,
+* # hello,
 
 * my google scholar's <a href="https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en">page</a>.<br>
 * my unimas expert's <a href="https://expert.unimas.my/profile/1396">page</a>.<br> 
@@ -46,8 +46,8 @@ _my research interests are computer vision, pattern recognition and educational 
 
 <details open> 
 <summary>biometric identification of sea turtles (chelonia mydas)</summary>
-<code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2019). Towards Automated Biometric
-Identification of Sea Turtles (Chelonia mydas).</code><br><br>
+<code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2018), Towards Automated Biometric
+Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Applications, 12(3). </code><br><br>
 <code>dataset will be uploaded soon.</code><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
