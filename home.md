@@ -86,4 +86,5 @@ PANDANDB, a dataset containing 140 aerial (70 raw + 70 rotated upright) images o
 4. [MinGW](http://www.mingw.org/)
 5. [NeHe - the best resource site for OpenGL](http://nehe.gamedev.net/)
 6. [colah's excellent lstm tutorial](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+7. [an excellent yt video on JPEG compression, DCT](https://www.youtube.com/watch?v=Q2aEzeMDHMA)
 ***
