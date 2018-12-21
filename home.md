@@ -7,7 +7,7 @@ _my research interests are computer vision, pattern recognition and educational 
 ### latest news
 * our work on biometric identification of sea turtles (chelonia mydas) will be published in Journal of ICT Research and Applications, 12(3), ITB, 2018.<br>
 <a href="https://www.scimagojr.com/journalsearch.php?q=21100268428&amp;tip=sid&amp;exact=no" title="SCImago Journal &amp; Country Rank"><img border="0" src="https://www.scimagojr.com/journal_img.php?id=21100268428" alt="SCImago Journal &amp; Country Rank"  /></a><br>
-we’re finishing up the ‘method’ paper and aim to publish it soon.
+we’re finishing up the ‘method’ paper and aim for publication soon.
 * very honoured to represent UNIMAS at SIBEC2018 (https://sibec2018.org/). we had our MO-WALL booth set up during the two-day expo and gained valuable feedbacks/exposure.
 * won a gold medal for MO-LEARN at SIIDEX2018 (Open Category), https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
 * won a gold medal for MO-WALL at INTEX2018 (Engineering & Technology Category), http://www.rimc.unimas.my/images/RIMC/Intex/InTEX18_Results.pdf
