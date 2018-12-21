@@ -72,7 +72,7 @@ Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Appl
 ***
 
 ### my datasets
-PANDANDB, a dataset containing 140 aerial (70 raw + 70 rotated upright) images of sea turtles (Chelonia mydas). dataset will be available soon.
+PANDAN-CHELOMY, a dataset containing 140 aerial (70 raw + 70 rotated upright) images of sea turtles (Chelonia mydas). dataset will be available soon.
 
 ***
 
