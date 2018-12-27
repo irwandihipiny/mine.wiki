@@ -5,7 +5,7 @@ my latest <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf">cur
 _my research interests are computer vision, pattern recognition and educational games. i also [[doodles]]_.
 
 ### latest news
-* in the last few months of 2018, we managed to complete our two research grants: UNIMAS-SGS (Passive Biometric Identification of Sea Turtles (Chelonia Mydas)) and MOHE-RACE (Background Subtraction in Egocentric Videos Depicting Activities of Daily Living). 
+* in the last few months of 2018, we managed to complete our two research grants: UNIMAS-SGS (Passive Biometric Identification of Sea Turtles (Chelonia Mydas), 24,550MYR) and MOHE-RACE (Background Subtraction in Egocentric Videos Depicting Activities of Daily Living, 47,800MYR). 
 * our initial work on biometric identification of sea turtles (chelonia mydas) will be published in Journal of ICT Research and Applications, 12(3), ITB, 2018.<br>
 <a href="https://www.scimagojr.com/journalsearch.php?q=21100268428&amp;tip=sid&amp;exact=no" title="SCImago Journal &amp; Country Rank"><img border="0" src="https://www.scimagojr.com/journal_img.php?id=21100268428" alt="SCImago Journal &amp; Country Rank"  /></a><br>
 we’re finishing up the ‘method’ paper and aiming for publication soon.
