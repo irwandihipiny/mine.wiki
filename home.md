@@ -55,8 +55,8 @@ Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Appl
 <details open> 
 <summary>activity recognition using gaze</summary>
 <code>i worked on modelling activities as a record of fixated visual landmarks, i.e., gaze regions (<a href="https://youtu.be/T9IAq90HNU0">see video</a>), [<a href="https://research-information.bristol.ac.uk/en/publications/recognising-egocentric-activities-from-gaze-regions-with-multiplevoting-bag-of-words(bd136aaa-7784-422e-ad39-bc59b0765da1).html">BRISTECHREPO12</a>]. the gaze regions can also be used to discover natural temporal cuts inside egocentric videos, [<a href="https://ieeexplore.ieee.org/document/7349836/">IEEECITA15</a>], and measuring task performance, [<a href="https://ieeexplore.ieee.org/document/8120635/">IEEEICSIPA17a</a>]. my PhD (2014) thesis is available <a href="http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.682564">here</a>, </code><br>
-<a href="https://ibb.co/ThDxK1Q"><img src="https://i.ibb.co/6sc7v8K/gaze1.png" alt="gaze1" border="0"></a>
-<a href="https://ibb.co/4YNJGyy"><img src="https://i.ibb.co/txC3tff/gaze2.png" alt="gaze2" border="0"></a> 
+<a href="https://ibb.co/ThDxK1Q"><img src="https://i.ibb.co/ThDxK1Q/gaze1.png" alt="gaze1" border="0"></a>
+<a href="https://ibb.co/4YNJGyy"><img src="https://i.ibb.co/4YNJGyy/gaze2.png" alt="gaze2" border="0"></a> 
 </details>
 
 ***
