@@ -1,6 +1,6 @@
 my google scholar's <a href="https://scholar.google.com/citations?user=-0x1BfIAAAAJ&hl=en">page</a>.<br>
 my unimas expert's <a href="https://expert.unimas.my/profile/1396">page</a>.<br> 
-my latest <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf">curriculum vitae</a>, <a href="https://www.dropbox.com/s/aji88n86reqlya1/IRWANDI-TS.pdf">teaching statement</a>.<br> 
+my latest (Dec 28th, 2018) <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf">curriculum vitae</a>, <a href="https://www.dropbox.com/s/aji88n86reqlya1/IRWANDI-TS.pdf">teaching statement</a>.<br> 
 
 _my research interests are computer vision, pattern recognition and educational games. i also [[doodles]]_.
 
@@ -25,7 +25,7 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 
 <details open> 
 <summary>mo-learn©: learning through motion (available for purchase)</summary>
-<code>[a set of 3 educational games with a touch-free interface.]</code><br>
+<code>[a set of 3 educational games with touch-free interface.]</code><br>
 <a href="https://www.facebook.com/irwandi.hipiny.52/posts/139532623640497">more details, </a>
 <a href="https://youtu.be/LGgK75R9QXQ">clip1, </a>
 <a href="https://youtu.be/rq7CyD3f7OE">clip2, </a>
