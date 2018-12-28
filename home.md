@@ -2,7 +2,7 @@ my google scholar's <a href="https://scholar.google.com/citations?user=-0x1BfIAA
 my unimas expert's <a href="https://expert.unimas.my/profile/1396">page</a>.<br> 
 my latest (Dec 28th, 2018) <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IRWANDI-CV.pdf">curriculum vitae</a>, <a href="https://www.dropbox.com/s/aji88n86reqlya1/IRWANDI-TS.pdf">teaching statement</a>.<br> 
 
-_my research interests are computer vision, pattern recognition and educational games. i also [[doodles]]_.
+my research interests are computer vision, pattern recognition and educational games. i also [[doodles]].
 
 ### latest news
 * during the period of sept - dec 2018, we had successfully completed our two research grants: UNIMAS-SGS (_Passive Biometric Identification of Sea Turtles (Chelonia Mydas)_, worths 24,550MYR) and MOHE-RACE (_Background Subtraction in Egocentric Videos Depicting Activities of Daily Living_, worths 47,800MYR). 
