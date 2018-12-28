@@ -47,9 +47,9 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 <details open> 
 <summary>biometric identification of sea turtles (chelonia mydas)</summary>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2018), Towards Automated Biometric
-Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Applications, 12(3). </code><br><br>
+Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Applications, 12(3). </code><br>
 <code>
-<a href="https://ir.unimas.my/cgi/users/home?screen=EPrint%3A%3AView&eprintid=22902">PANDAN-CHELOMY Dataset</a></code><br>
+<a href="https://ir.unimas.my/cgi/users/home?screen=EPrint%3A%3AView&eprintid=22902">PANDAN-CHELOMY Dataset</a></code><br><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 <br>
@@ -75,7 +75,8 @@ Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Appl
 ***
 
 ### my datasets
-PANDAN-CHELOMY, a dataset containing 140 aerial (70 raw + 70 rotated upright) images of sea turtles (Chelonia mydas). dataset will be available soon.
+PANDAN-CHELOMY, a dataset containing 140 aerial (70 raw + 70 rotated upright) images of sea turtles (Chelonia mydas).
+[<a href="https://ir.unimas.my/cgi/users/home?screen=EPrint%3A%3AView&eprintid=22902">PANDAN-CHELOMY Dataset</a>]
 
 ***
 
