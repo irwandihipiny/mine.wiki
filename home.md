@@ -47,7 +47,7 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 <details open> 
 <summary>biometric identification of sea turtles (chelonia mydas)</summary>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2018), Towards Automated Biometric
-Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Applications. </code><br>
+Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Applications, 12(3), <a href="http://journals.itb.ac.id/index.php/jictra/issue/view/783">link</a>.</code><br>
 <code>
 <a href="https://ir.unimas.my/22902/">PANDAN-CHELOMY Dataset</a></code><br><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
