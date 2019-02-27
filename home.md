@@ -12,6 +12,7 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 * very honoured to represent UNIMAS at SIBEC2018 (https://sibec2018.org/). we had our MO-WALL booth set up during the two-day expo and gained valuable feedbacks/exposure.
 * won a gold medal for MO-LEARN at SIIDEX2018 (Open Category), https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
 * won a gold medal for MO-WALL at INTEX2018 (Engineering & Technology Category), http://www.rimc.unimas.my/images/RIMC/Intex/InTEX18_Results.pdf
+* won a bronze medal for MO-WALL at MTE2019, http://mte.org.my/
 ***
 
 ### stuffs i'd completed/currently working on:
