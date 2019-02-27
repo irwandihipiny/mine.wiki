@@ -5,6 +5,7 @@ my latest (Dec 28th, 2018) <a href="https://www.dropbox.com/s/4pw82if4wh53ml5/IR
 my research interests are computer vision, pattern recognition and educational games. i also [[doodles]].
 
 ### latest news
+* won a bronze medal for MO-WALL at MTE2019, http://mte.org.my/
 * during the period of sept - dec 2018, we had successfully completed our two research grants: UNIMAS-SGS (_Passive Biometric Identification of Sea Turtles (Chelonia Mydas)_, worths 24,550MYR) and MOHE-RACE (_Background Subtraction in Egocentric Videos Depicting Activities of Daily Living_, worths 47,800MYR). 
 * our initial work on biometric identification of sea turtles (chelonia mydas) is published in Journal of ICT Research and Applications, 12(3), 256-266, doi:10.5614/itbj.ict.res.appl.2018.12.3.4, <a href="http://journals.itb.ac.id/index.php/jictra/issue/view/783">link</a>. the dataset can be downloaded <a href="https://ir.unimas.my/22902/">here</a><br>
 <a href="https://www.scimagojr.com/journalsearch.php?q=21100268428&amp;tip=sid&amp;exact=no" title="SCImago Journal &amp; Country Rank"><img border="0" src="https://www.scimagojr.com/journal_img.php?id=21100268428" alt="SCImago Journal &amp; Country Rank"  /></a><br>
@@ -12,7 +13,6 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 * very honoured to represent UNIMAS at SIBEC2018 (https://sibec2018.org/). we had our MO-WALL booth set up during the two-day expo and gained valuable feedbacks/exposure.
 * won a gold medal for MO-LEARN at SIIDEX2018 (Open Category), https://www.newsarawaktribune.com.my/news/siidex-draws-707-participants/
 * won a gold medal for MO-WALL at INTEX2018 (Engineering & Technology Category), http://www.rimc.unimas.my/images/RIMC/Intex/InTEX18_Results.pdf
-* won a bronze medal for MO-WALL at MTE2019, http://mte.org.my/
 ***
 
 ### stuffs i'd completed/currently working on:
