@@ -7,7 +7,7 @@ my research interests are computer vision, pattern recognition and educational g
 ### latest news
 * won a bronze medal for MO-WALL at MTE2019, http://mte.org.my/
 * during the period of sept - dec 2018, we had successfully completed our two research grants: UNIMAS-SGS (_Passive Biometric Identification of Sea Turtles (Chelonia Mydas)_, worths 24,550MYR) and MOHE-RACE (_Background Subtraction in Egocentric Videos Depicting Activities of Daily Living_, worths 47,800MYR). 
-* our initial work on biometric identification of sea turtles (chelonia mydas) is published in Journal of ICT Research and Applications, 12(3), 256-266, <a href="http://journals.itb.ac.id/index.php/jictra/issue/view/783">doi:10.5614/itbj.ict.res.appl.2018.12.3.4</a>. <a href="https://ir.unimas.my/22902/">[dataset]</a>, <a href="https://www.dropbox.com/s/z1j5vedueikawjb/TURTLES.zip">[codes]</a>.<br>
+* our initial work on biometric identification of sea turtles (chelonia mydas) is published in Journal of ICT Research and Applications, 12(3), 256-266, <a href="http://journals.itb.ac.id/index.php/jictra/issue/view/783">doi:10.5614/itbj.ict.res.appl.2018.12.3.4</a>. <a href="https://ir.unimas.my/22902/">[dataset]</a>, <a href="https://www.dropbox.com/s/z1j5vedueikawjb/TURTLES.zip">[code]</a>.<br>
 <a href="https://www.scimagojr.com/journalsearch.php?q=21100268428&amp;tip=sid&amp;exact=no" title="SCImago Journal &amp; Country Rank"><img border="0" src="https://www.scimagojr.com/journal_img.php?id=21100268428" alt="SCImago Journal &amp; Country Rank"  /></a><br>
 we’re finishing up the ‘method’ paper and aiming for publication soon.
 * very honoured to represent UNIMAS at SIBEC2018 (https://sibec2018.org/). we had our MO-WALL booth set up during the two-day expo and gained valuable feedbacks/exposure.
@@ -39,8 +39,7 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 <summary>mo-wall© (available for purchase)</summary>
 <code>[a touch-free info-kiosk software.]</code>
 <br>
-<a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>
-<a href="https://youtu.be/ca1pRECyv9M">clip1</a><br>
+<a href="https://www.facebook.com/irwandi.hipiny.52/posts/169078874019205">more details</a>, <a href="https://youtu.be/ca1pRECyv9M">clip1</a><br>
 <a href="https://ibb.co/fmx5AV"><img src="https://image.ibb.co/dDMXqV/mowall.png" alt="MOWALL" border="0"></a>
 </details>
 <br>
@@ -49,8 +48,9 @@ we’re finishing up the ‘method’ paper and aiming for publication soon.
 <summary>biometric identification of sea turtles (chelonia mydas)</summary>
 <code>Hipiny, I., Ujir, H., Mujahid, A., and Yahya, N.K. (2018), Towards Automated Biometric
 Identification of Sea Turtles (Chelonia mydas), Journal of ICT Research and Applications, 12(3), 256-266, doi:10.5614/itbj.ict.res.appl.2018.12.3.4, <a href="http://journals.itb.ac.id/index.php/jictra/issue/view/783">link</a>.</code><br>
-<code>
-<a href="https://ir.unimas.my/22902/">PANDAN-CHELOMY Dataset</a>,<a href="https://www.dropbox.com/s/z1j5vedueikawjb/TURTLES.zip"> Our codes</a></code><br><br>
+<code><a href="https://ir.unimas.my/22902/">PANDAN-CHELOMY Dataset</a>,</code>
+<code><a href="https://www.dropbox.com/s/z1j5vedueikawjb/TURTLES.zip">Our code</a></code>
+<br><br>
 <a href="https://ibb.co/fwnv2T"><img src="https://image.ibb.co/d8kR98/2.png" alt="2" border="0"></a>
 </details>
 <br>
